@@ -1,0 +1,8 @@
+{
+  "name": "Timreads",
+  "description": "A social book-trading PWA with a 14-day synchronization cycle, live auctions, and genre-based couch rooms.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

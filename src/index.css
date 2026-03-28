@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Newsreader", serif;
+  --color-primary: var(--primary);
+  --color-parchment: var(--parchment);
+  --color-bg-main: var(--bg-main);
+  --color-bg-card: var(--bg-card);
+  --color-border-subtle: var(--border-subtle);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+}
+
+:root {
+  --primary: #194ce6;
+  --parchment: #eaddca;
+  --bg-main: #ffffff;
+  --bg-card: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+}
+
+.dark {
+  --bg-main: #111521;
+  --bg-card: #1a1f2e;
+  --border-subtle: #1e293b;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+/* Custom Theme: Midnight (Deep Space) */
+.theme-midnight {
+  --primary: #818cf8; /* Indigo 400 */
+  --parchment: #c084fc; /* Purple 400 */
+  --bg-main: #020617; /* Slate 950 - Deepest Blue */
+  --bg-card: #0f172a; /* Slate 900 */
+  --border-subtle: #1e293b; /* Slate 800 */
+  --text-main: #f8fafc; /* Slate 50 */
+  --text-muted: #94a3b8; /* Slate 400 */
+}
+
+/* Custom Theme: Forest Library */
+.theme-forest {
+  --primary: #22c55e;
+  --bg-main: #064e3b;
+  --bg-card: #065f46;
+  --border-subtle: #047857;
+  --text-main: #ecfdf5;
+  --text-muted: #a7f3d0;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-text-main antialiased transition-colors duration-300;
+    font-family: var(--font-display);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
